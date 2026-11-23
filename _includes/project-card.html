@@ -1,6 +1,10 @@
 {%- assign p = include.project -%}
 <a class="project-card" href="{{ p.url | relative_url }}">
+  {%- if p.image %}
   <div class="project-card-media"><img src="{{ p.image | relative_url }}" alt="{{ p.title }}" loading="lazy"></div>
+  {%- else %}
+  <div class="project-card-media is-empty"><i class="bi bi-image" aria-hidden="true"></i></div>
+  {%- endif %}
   <div class="project-card-body">
     <h3>{{ p.title }}</h3>
     {%- if p.description %}<p>{{ p.description }}</p>{% endif -%}

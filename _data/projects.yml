@@ -10,9 +10,13 @@
 # A project that isn't listed here still appears, after the listed ones.
 order:
   - 2024-1-Miniature-SLM-System
+  - 2026-2-Frame-Guarding
+  - 2026-2-Solar-ePaper-Display
+  - 2026-2-HAAS-Machining
   - 2025-2-Torque-Wrench-Design
   - 2026-1-Mechatronics-Comp-Bot
   - 2023-1-Water-Gun
+  - 2025-2-Accordion-CAD
   - 2025-2-ECG-Model
 
 # Projects listed here are taken off the live site: they are removed from every
@@ -22,4 +26,5 @@ order:
 # Uncomment a line, or add one, to hide a project.
 hidden:
   - 2025-2-Accordion-CAD
-  # - 2025-2-ECG-Model
+  - 2026-2-HAAS-Machining
+  - 2025-2-ECG-Model

@@ -14,9 +14,9 @@ subtitle                 : "Mechanical design, rapid prototyping, and high-preci
 name                     : Thomas Wells
 description              : Thomas Wells - Projects and CV
 baseurl                  : "/Thomas-Wells-Portfolio" # Set this to your repo name (keep the leading slash)
-# Optional footer links — uncomment and fill in to show them
-# email                  : you@example.com
-# linkedin               : https://www.linkedin.com/in/your-profile
+# Footer and CV page contact links
+email                    : thomaslinwells@gmail.com
+linkedin                 : https://www.linkedin.com/in/thomas-l-wells/
 
 # Theme and Style
 theme: jekyll-theme-minimal

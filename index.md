@@ -6,7 +6,7 @@ title: Thomas Wells
 <section class="hero">
   <div class="wrap hero-inner">
     <div class="hero-text">
-      <p class="eyebrow">Mechanical &amp; Aerospace Engineering · Cornell</p>
+      <p class="eyebrow">Mechanical Engineering · Cornell</p>
       <h1>{{ site.name }}</h1>
       <p class="lead">{{ site.subtitle }}</p>
       <div class="hero-actions">

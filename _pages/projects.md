@@ -7,7 +7,7 @@ permalink: /projects/
 <section class="wrap page-header">
   <p class="eyebrow">Portfolio</p>
   <h1>Projects</h1>
-  <p class="lead">Design, analysis, and build work, newest first.</p>
+  <p class="lead">Design, analysis, and build work.</p>
 </section>
 
 <section class="wrap">

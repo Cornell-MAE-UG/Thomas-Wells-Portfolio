@@ -4,6 +4,16 @@
 > <http://127.0.0.1:4000/Thomas-Wells-Portfolio/>. Pages rebuild and the browser refreshes
 > automatically when you save. Restart the server after editing `_config.yml`.
 
+> **Image layouts (project pages):** add a class after an image with `{: .class}`.
+> - `{: .center-image}`: full width, on its own line.
+> - `{: .inline-image-l}` / `{: .inline-image-r}`: floats left/right with text wrapping around it.
+>   Put the image line *before* the paragraph it should sit beside.
+> - `{: .image-row}`: side-by-side images. Put the images on consecutive lines (no class on
+>   each), then `{: .image-row}` on the next line.
+> - `{: .image-gallery}`: same as `.image-row`, but shows one large image at a time with a
+>   thumbnail strip; visitors cycle through with arrows, the mouse wheel, or a swipe. Each
+>   image's alt text (the part in `![...]`) becomes its caption.
+
 This is a template for you to start building your professional portfolio. It is also part of your journey at MAE and will be reviewed, as needed, by your instructor and the Undergraduate Program Office.
 
 Note that this is your personal copy of the portfolio template repository. It was created automatically when you accepted the Assignment through the GitHub Classroom link you were provided.
