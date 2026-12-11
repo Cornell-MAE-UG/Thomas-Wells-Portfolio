@@ -13,6 +13,8 @@
 > - `{: .image-gallery}`: same as `.image-row`, but shows one large image at a time with a
 >   thumbnail strip; visitors cycle through with arrows, the mouse wheel, or a swipe. Each
 >   image's alt text (the part in `![...]`) becomes its caption.
+> - Markdown pipe tables, `>` quotes and `###` subheadings are styled automatically. Add
+>   `{: .references}` on the line after a list to style it as a reference list.
 
 This is a template for you to start building your professional portfolio. It is also part of your journey at MAE and will be reviewed, as needed, by your instructor and the Undergraduate Program Office.
 

@@ -18,6 +18,7 @@ order:
   - 2023-1-Water-Gun
   - 2025-2-Accordion-CAD
   - 2025-2-ECG-Model
+  - 2026-2-Boeing-737-MAX-Ethics
 
 # Projects listed here are taken off the live site: they are removed from every
 # list, and their own page shows a short "being updated" notice instead of the
@@ -28,3 +29,5 @@ hidden:
   - 2025-2-Accordion-CAD
   - 2026-2-HAAS-Machining
   - 2025-2-ECG-Model
+  # Draft: review before publishing
+  # - 2026-2-Boeing-737-MAX-Ethics

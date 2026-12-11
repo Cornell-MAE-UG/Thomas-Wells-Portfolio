@@ -1042,6 +1042,101 @@ p.image-gallery {
 }
 
 // ==========================================================================
+// Tables, quotes, subheadings and references (write-ups)
+// ==========================================================================
+
+// Markdown pipe tables are styled automatically
+.prose table {
+  width: 100%;
+  margin: 1.75rem 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+
+  th, td {
+    padding: 0.6rem 0.75rem;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--border);
+  }
+
+  th + th, td + td {
+    border-left: 1px solid var(--border);
+  }
+
+  thead th {
+    font-weight: 600;
+    color: var(--text);
+    background: var(--surface-alt);
+  }
+
+  tbody tr:last-child td {
+    border-bottom: 0;
+  }
+
+  tbody tr:hover td {
+    background: #fafbfc;
+  }
+
+  @media (max-width: 575.98px) {
+    font-size: 0.8125rem;
+
+    th, td {
+      padding: 0.45rem 0.5rem;
+    }
+  }
+}
+
+.prose blockquote {
+  margin: 1.75rem 0;
+  padding: 1rem 1.25rem;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--accent-soft);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+// Subheadings under the <p><strong> section headings
+.project-body {
+  h3 {
+    font-size: 1.1rem;
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+  }
+
+  h4 {
+    font-size: 1rem;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+}
+
+// Reference list: add `{: .references}` on the line after the list
+.prose .references {
+  padding-left: 0;
+  list-style: none;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--muted);
+
+  li {
+    margin-bottom: 0.6rem;
+  }
+}
+
+// ==========================================================================
 // Code blocks (Rouge)
 // ==========================================================================
 
